@@ -98,7 +98,7 @@ $client->embedInvoice('mein_shop_beleg.pdf', $invoiceData, 'zugferd_fertig.pdf')
 ```
 
 ### 3. `generateXRechnung(array $data, ?string $outputPath = null): string`
-Erstellt reines XML ohne PDF (Pflicht für deutsche Behörden / B2G).
+Erstellt reines XML ohne PDF (Pflicht für deutsche Behörden / B2G, unterstützt `buyer_reference` / Leitweg-ID `BT-10`).
 
 ### 4. `validate($file, ?string $filename = null): ValidationResult`
 Prüft jede PDF- oder XML-Rechnung auf Einhaltung der europäischen Norm EN 16931 und offizielle XSD-Schemata.

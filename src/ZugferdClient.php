@@ -49,7 +49,7 @@ class ZugferdClient
         $headers = [
             'Content-Type: application/json',
             'X-API-Key: ' . $this->apiKey,
-            'User-Agent: zugferd-php-client/0.1.0',
+            'User-Agent: zugferd-php-client/0.1.1',
         ];
 
         $pdfBytes = $this->request('POST', $url, $headers, $payload);
@@ -94,7 +94,7 @@ class ZugferdClient
 
             $headers = [
                 'X-API-Key: ' . $this->apiKey,
-                'User-Agent: zugferd-php-client/0.1.0',
+                'User-Agent: zugferd-php-client/0.1.1',
             ];
 
             $pdfBytes = $this->request('POST', $url, $headers, $postFields, true);
@@ -127,7 +127,7 @@ class ZugferdClient
         $headers = [
             'Content-Type: application/json',
             'X-API-Key: ' . $this->apiKey,
-            'User-Agent: zugferd-php-client/0.1.0',
+            'User-Agent: zugferd-php-client/0.1.1',
         ];
 
         $xml = $this->request('POST', $url, $headers, $payload);
@@ -170,7 +170,7 @@ class ZugferdClient
 
             $headers = [
                 'X-API-Key: ' . $this->apiKey,
-                'User-Agent: zugferd-php-client/0.1.0',
+                'User-Agent: zugferd-php-client/0.1.1',
             ];
 
             $response = $this->request('POST', $url, $headers, $postFields, true);
@@ -199,7 +199,7 @@ class ZugferdClient
         $url = $this->baseUrl . '/v1/invoice/billing/status';
         $headers = [
             'X-API-Key: ' . $this->apiKey,
-            'User-Agent: zugferd-php-client/0.1.0',
+            'User-Agent: zugferd-php-client/0.1.1',
         ];
 
         $response = $this->request('GET', $url, $headers);
