@@ -140,6 +140,10 @@ $client = new ZugferdClient('zg_live_mein_api_key');
 * **Free Online Validator:** Test your invoices instantly in your browser at [e-rechnung-cloud.de/validator](https://e-rechnung-cloud.de/validator).
 * **Lightweight:** Native cURL implementation with zero third-party composer dependencies.
 
+### 🛠️ Done-For-You Integration Setup (Fixed Price, 0 € Deposit)
+
+Prefer a turnkey setup instead of building the CSV/JSON mapping or Make/n8n/WooCommerce flow yourself? We configure and validate your EN 16931 / ZUGFeRD / XRechnung pipeline end-to-end (including 3 validated sample invoices and 100 starter credits, starting at 590 €). **0 € upfront deposit** – pay only after reviewing your working preview. Available from Jan 1, 2027: [Reserve a January onboarding slot](https://e-rechnung-cloud.de/#integrations-packages).
+
 ---
 
 ## 📄 Lizenz
