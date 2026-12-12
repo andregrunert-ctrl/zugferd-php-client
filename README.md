@@ -118,6 +118,11 @@ $client = new ZugferdClient('zg_live_mein_api_key');
 ## 🌐 Nützliche Links
 
 * **Live-Web-Validator:** [https://e-rechnung-cloud.de/validator](https://e-rechnung-cloud.de/validator) (Kostenlos Dateien im Browser prüfen)
+* **Leitweg-ID Prüfer & Generator:** [https://e-rechnung-cloud.de/leitweg-id](https://e-rechnung-cloud.de/leitweg-id) (ISO 7064 MOD 97-10 & Bundesland-Erkennung)
+* **Wissens-Hub & Praxis-Guides:** [https://e-rechnung-cloud.de/wissen](https://e-rechnung-cloud.de/wissen) (DATEV, XRechnung REST API, Fehlercodes)
+  * [ZUGFeRD PHP & Laravel API Guide](https://e-rechnung-cloud.de/wissen/zugferd-php-laravel-api-integration)
+  * [DATEV E-Rechnung & ZUGFeRD API Guide](https://e-rechnung-cloud.de/wissen/datev-e-rechnung-zugferd-api)
+  * [XRechnung REST API Guide](https://e-rechnung-cloud.de/wissen/xrechnung-rest-api)
 * **Interaktive API-Dokumentation (Swagger):** [https://e-rechnung-cloud.de/docs](https://e-rechnung-cloud.de/docs)
 * **Preise & Tarife:** [https://e-rechnung-cloud.de/#pricing](https://e-rechnung-cloud.de/#pricing)
 * **PHP & Laravel Tutorial:** [https://e-rechnung-cloud.de/tutorials/php-zugferd](https://e-rechnung-cloud.de/tutorials/php-zugferd)
