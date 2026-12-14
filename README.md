@@ -144,6 +144,8 @@ $client = new ZugferdClient('zg_live_mein_api_key');
 
 Prefer a turnkey setup instead of building the CSV/JSON mapping or Make/n8n/WooCommerce flow yourself? We configure and validate your EN 16931 / ZUGFeRD / XRechnung pipeline end-to-end (including 3 validated sample invoices and 100 starter credits, starting at 590 €). **0 € upfront deposit** – pay only after reviewing your working preview. Available from Jan 1, 2027: [Reserve a January onboarding slot](https://e-rechnung-cloud.de/#integrations-packages).
 
+> 💡 **Just need ad-hoc ZUGFeRD / XRechnung invoice conversion or validation without coding?** [Order directly on Fiverr →](https://www.fiverr.com/andre_grunert/convert-and-validate-pdf-invoices-into-german-zugferd-and-xrechnung)
+
 ---
 
 ## 📄 Lizenz
