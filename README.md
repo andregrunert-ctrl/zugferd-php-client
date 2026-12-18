@@ -124,6 +124,7 @@ $client = new ZugferdClient('zg_live_mein_api_key');
   * [DATEV E-Rechnung & ZUGFeRD API Guide](https://e-rechnung-cloud.de/wissen/datev-e-rechnung-zugferd-api)
   * [XRechnung REST API Guide](https://e-rechnung-cloud.de/wissen/xrechnung-rest-api)
 * **Interaktive API-Dokumentation (Swagger):** [https://e-rechnung-cloud.de/docs](https://e-rechnung-cloud.de/docs)
+* **Offizielle Make.com App:** [E-Rechnung Cloud (ZUGFeRD & XRechnung) im Make-Verzeichnis](https://www.make.com/integrations) *(verifizierte App in allen Make-Zonen, siehe auch [Make.com Anleitung](https://e-rechnung-cloud.de/tutorials/make-zugferd))*
 * **Preise & Tarife:** [https://e-rechnung-cloud.de/#pricing](https://e-rechnung-cloud.de/#pricing)
 * **PHP & Laravel Tutorial:** [https://e-rechnung-cloud.de/tutorials/php-zugferd](https://e-rechnung-cloud.de/tutorials/php-zugferd)
 * **WooCommerce Guide:** [https://e-rechnung-cloud.de/tutorials/woocommerce-e-rechnung](https://e-rechnung-cloud.de/tutorials/woocommerce-e-rechnung)
@@ -138,6 +139,7 @@ $client = new ZugferdClient('zg_live_mein_api_key');
 * **XRechnung (XML-only):** Generate pure CII XML required for German public sector mandates (B2G).
 * **Validation Engine:** Validate incoming PDF/A-3 and XML invoices against official XSD schemas and EN 16931 business rules.
 * **Free Online Validator:** Test your invoices instantly in your browser at [e-rechnung-cloud.de/validator](https://e-rechnung-cloud.de/validator).
+* **Official Make.com App:** Verified integration **„E-Rechnung Cloud (ZUGFeRD & XRechnung)“** available across all Make zones in the [Make Integrations Directory](https://www.make.com/integrations).
 * **Lightweight:** Native cURL implementation with zero third-party composer dependencies.
 
 ### 🛠️ Done-For-You Integration Setup (Fixed Price, 0 € Deposit)
