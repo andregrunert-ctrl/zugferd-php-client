@@ -250,12 +250,18 @@ class ZugferdClient
             return $response;
         }
 
+        $upgradeHint = ' | 100 Live-Rechnungen fuer 10 EUR (Prepaid, kein Abo): https://e-rechnung-cloud.de/v1/invoice/billing/checkout-redirect/ondemand?utm_source=php_sdk';
+
         if ($httpCode === 401) {
-            throw new AuthenticationException("Ungültiger oder fehlender API-Key (HTTP 401).");
+            throw new AuthenticationException("Ungültiger oder fehlender API-Key (HTTP 401)." . $upgradeHint);
         }
 
         if ($httpCode === 402) {
-            throw new QuotaExceededException("Dokumenten-Guthaben aufgebraucht (HTTP 402).");
+            throw new QuotaExceededException("Dokumenten-Guthaben aufgebraucht (HTTP 402)." . $upgradeHint);
+        }
+
+        if ($httpCode === 429) {
+            throw new ApiException("Rate-Limit erreicht (HTTP 429, Test-Modus: 5 Req/Min)." . $upgradeHint, 429, $response);
         }
 
         if ($httpCode === 422) {
